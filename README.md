@@ -1,16 +1,30 @@
-## Hi there 👋
+# 👋 Hi, I'm Mohanoor Rahman
 
-<!--
-**iammohanoor/iammohanoor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student · 📍 Bogura, Bangladesh · 🤖 Aspiring AI Developer
 
-Here are some ideas to get you started:
+I create AI-powered videos and build tools with AI. Right now I'm learning
+Python and documenting my journey — building in public, one project at a time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🎬 What I Do Now
+
+- 🎥 **AI documentary videos** — motion graphics, maps, charts and animated scenes made with code
+- ✂️ **AI video editing** — raw talking videos turned into motion-graphics edits with captions
+- 🧠 **Prompt engineering** — master prompts and skill files that teach AI my exact style
+- 🐍 **Learning Python** — on a fully free path, building small projects as I go
+
+## 🛠️ Tools I Use
+
+`Python` `FFmpeg` `Remotion` `Three.js` `HyperFrames` `Whisper`
+`Gemini` `Claude` `Antigravity` `Git` `GitHub`
+
+## 🎯 Currently Learning
+
+- Python programming
+- AI agents and automation
+- English AI-video content for a global audience
+
+---
+
+⭐ *"Build in public. Learn by making."*
