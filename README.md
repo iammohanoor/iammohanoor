@@ -14,6 +14,10 @@ Python and documenting my journey — building in public, one project at a time.
 - 🧠 **Prompt engineering** — master prompts and skill files that teach AI my exact style
 - 🐍 **Learning Python** — on a fully free path, building small projects as I go
 
+## 🚀 Projects
+
+- 🧪 **[Chemistry Wedding 3D Animations](https://github.com/iammohanoor/chemistry-wedding-3d-animations)** — a 30-second 3D-style animated short explaining the glucose molecule (C₆H₁₂O₆) through a Bengali wedding story, built with AI-assisted coding from my own scene-by-scene prompt
+
 ## 🛠️ Tools I Use
 
 `Python` `FFmpeg` `Remotion` `Three.js` `HyperFrames` `Whisper`
